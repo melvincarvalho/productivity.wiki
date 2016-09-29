@@ -5,6 +5,7 @@
 * 4 desktops
 * better clock
 * sidebar
+* indicator-multiload
 
 ## Hotkeys
 * move
