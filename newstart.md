@@ -16,4 +16,5 @@
 ## Security
 * webid cert
 * software updates
+* connect to wifi
 
