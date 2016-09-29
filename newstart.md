@@ -6,6 +6,7 @@
 * better clock
 * sidebar
 * indicator-multiload
+* turn of screensaver
 
 ## Hotkeys
 * move
@@ -24,3 +25,9 @@
 ## Autostart
 * chromium-browser
 * gnome-terminal
+
+## Settings
+* bashrc
+
+## Bin
+* points
