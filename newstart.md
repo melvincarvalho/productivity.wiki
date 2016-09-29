@@ -3,16 +3,17 @@
 ## Look and feel
 * better theme for profile
 * 4 desktops
+* better clock
 
 ## Hotkeys
 * move
 * points
 
-##install
+## Install
 * git
 * chromium-browser
 
-## security
+## Security
 * webid cert
 * software updates
 
