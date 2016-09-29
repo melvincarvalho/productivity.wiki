@@ -18,6 +18,7 @@
 * webid cert
 * software updates
 * connect to wifi
+* ssh key
 
 ## Autostart
 * chromium-browser
