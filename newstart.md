@@ -1,0 +1,16 @@
+#what to do on newstart
+
+## Look and feel
+* better theme for profile
+* 4 desktops
+
+## Hotkeys
+* move
+
+##install
+* git
+* chromium-browser
+
+## security
+* webid cert
+
