@@ -4,6 +4,7 @@
 * better theme for profile
 * 4 desktops
 * better clock
+* sidebar
 
 ## Hotkeys
 * move
@@ -18,3 +19,5 @@
 * software updates
 * connect to wifi
 
+## Autostart
+* chromium-browser
