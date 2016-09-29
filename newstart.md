@@ -6,6 +6,7 @@
 
 ## Hotkeys
 * move
+* points
 
 ##install
 * git
