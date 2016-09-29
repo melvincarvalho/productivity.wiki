@@ -15,6 +15,7 @@
 ## Install
 * git
 * chromium-browser
+* autojump
 
 ## Security
 * webid cert
