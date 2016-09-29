@@ -21,3 +21,4 @@
 
 ## Autostart
 * chromium-browser
+* gnome-terminal
